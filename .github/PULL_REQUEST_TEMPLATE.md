@@ -1,4 +1,14 @@
-## Summary
+Fixes VAN-___
+
+<!--
+First line: `Fixes VAN-123` closes the Linear issue when this merges.
+Use `Refs VAN-123` instead to link the issue without closing it.
+
+Branch name: use the Linear issue's branch name ("Copy git branch name"),
+for example `engineering/van-123-short-title`.
+-->
+
+## What changed
 
 <!-- What does this PR change, and why? -->
 
@@ -15,9 +25,24 @@
 - [ ] Tests or manual verification notes included when behavior changes
 - [ ] Docs / version pins updated if user-facing
 
-## Test plan
+## Checks
 
-<!-- How did you verify? -->
+<!-- One row per command you ran, with its return code. -->
+
+| Command | Return code |
+| --- | ---: |
+| | |
+
+## Base and head SHAs
+
+- Base:
+- Head:
+
+## Gap list
+
+<!-- What these checks do not prove. -->
+
+-
 
 ## Review notes
 
